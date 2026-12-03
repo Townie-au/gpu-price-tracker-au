@@ -1,9 +1,5 @@
 [
   {
-    "date": "2025-12-02",
-    "lowest_price_aud": null
-  },
-  {
     "date": "2025-12-03",
     "lowest_price_aud": null
   },
@@ -1457,6 +1453,10 @@
   },
   {
     "date": "2026-12-03",
+    "lowest_price_aud": null
+  },
+  {
+    "date": "2026-12-04",
     "lowest_price_aud": null
   }
 ]
