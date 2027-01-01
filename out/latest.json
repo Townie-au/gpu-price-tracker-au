@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T13:46:32.054475+10:00",
+  "ts": "2027-01-01T13:51:39.275334+10:00",
   "sku": "MSI GeForce RTX 5070 Ti INSPIRE 3X OC",
   "lowest": null,
   "stores": [
@@ -45,6 +45,12 @@
       "in_stock": null,
       "url": "https://www.mwave.com.au/product/msi-geforce-rtx-5070-ti-inspire-3x-oc-plus-16gb-video-card-ac81860",
       "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\nnavigating to \"https://www.mwave.com.au/product/msi-geforce-rtx-5070-ti-inspire-3x-oc-plus-16gb-video-card-ac81860\", waiting until \"networkidle\"\n"
+    },
+    {
+      "store": "PLE",
+      "price_aud": null,
+      "in_stock": null,
+      "url": "https://www.ple.com.au/products/672376/gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16gb-gddr7"
     }
   ]
 }
